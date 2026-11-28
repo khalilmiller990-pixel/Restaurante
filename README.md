@@ -74,3 +74,8 @@ Las consultas de EF Core parametrizan los valores para evitar construir SQL conc
 
 Las contraseñas nuevas o modificadas se guardan como hashes PBKDF2 con sal; no se almacenan en texto plano. Este sistema administra usuarios y roles,
 pero no incluye por sí mismo un formulario de inicio de sesión ni verificación de contraseñas.
+
+
+
+
+
